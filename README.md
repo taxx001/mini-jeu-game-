@@ -1,4 +1,4 @@
-# mini-jeu-game-
+# mini_jeu
 import random
 
 # JEU DU PENDU NUL
@@ -6,7 +6,7 @@ import random
 # Il y a pas de dessin de pendu, c'est juste du texte.
 
 def jouer_pendu():
-    mots = ["python", "ecole", "lille", "alternance", "biere", "faucon"]
+    mots = ["python", "jeu", "prenom", "verbe", "biere", "faucon"]
     mot_a_deviner = random.choice(mots).upper()
     lettres_trouvees = []
     erreurs = 0
@@ -14,8 +14,7 @@ def jouer_pendu():
 
     print("\n=== BIENVENUE AU PENDU (Version Moche) ===")
     print("Le mot a " + str(len(mot_a_deviner)) + " lettres.")
-
-    # On fait tourner le jeu
+    
     while erreurs < 6:
         print("\n------------------------------")
         # On affiche le mot avec des tirets
@@ -29,15 +28,13 @@ def jouer_pendu():
         print("Lettres ratées : " + str(lettres_ratees))
         print("Erreurs : " + str(erreurs) + "/6")
 
-        # On a gagné ?
         if "_" not in affichage_mot:
             print("\n!!! GAGNÉ !!! T'es fort.")
             break
 
-        # On demande une lettre
         propositon = input("Devine une lettre (en majuscule ou pas osef) : ").upper()
 
-        # On vérifie
+
         if not propositon.isalpha() or len(propositon) != 1:
             print("Met juste UNE lettre, abruti...")
             continue
@@ -58,5 +55,5 @@ def jouer_pendu():
         print("\n!!! PERDU !!! Le mot était : " + mot_a_deviner)
         print("T'es vraiment pas bon.")
 
-# Lancer le jeu
+# Pour lancer le jeu
 jouer_pendu()
