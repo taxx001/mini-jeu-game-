@@ -1,7 +1,7 @@
 # mini-jeu-game-
 import random
 
-# -- MON JEU DU PENDU NUL --
+# JEU DU PENDU NUL
 # Fait par moi un soir où j'avais rien à faire.
 # Il y a pas de dessin de pendu, c'est juste du texte.
 
